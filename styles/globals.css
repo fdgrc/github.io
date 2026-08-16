@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,body,#root {
+  height: 100%;
+}
+body {
+  @apply bg-white text-slate-900;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.container { @apply max-w-4xl mx-auto px-4 py-8; }
+.btn { @apply bg-emerald-600 text-white px-4 py-2 rounded-md inline-block; }
+.card { @apply bg-gray-50 rounded-lg shadow p-4; }

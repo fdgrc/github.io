@@ -1,0 +1,5 @@
+This folder is for images (icon, screenshots). Replace with your images:
+- public/icon.png
+- public/images/screenshot1.png
+- public/images/screenshot2.png
+- public/images/screenshot3.png
